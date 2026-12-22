@@ -1,17 +1,17 @@
 # Hola, soy Joanna Carrillo 👋
 
 **Desarrolladora Full-Stack / Frontend (React · Next.js · TypeScript · Firebase / GCP)**  
-📍 Santiago, Chile · 🎓 Estudiante de Ingeniería en Informática y Ciberseguridad · 💼 Lic. en Comunicación Social (USM)
+📍 Santiago, Chile · 🎓 Ingeniería en Informática y Ciberseguridad — Instituto Profesional IPG (en curso) · 💼 Lic. en Comunicación Social (USM)
 
-Construyo plataformas web corporativas de extremo a extremo combinando ingeniería frontend/cloud moderna con más de 6 años de experiencia real en operaciones, logística y administración de flotas.
+Construyo plataformas web corporativas de extremo a extremo combinando ingeniería frontend/cloud moderna y flujos de desarrollo asistidos por agentes de IA con más de 6 años de experiencia real en operaciones, logística y administración de flotas.
 
 ---
 
 ### 🛠️ Stack Tecnológico
 
 - **Frontend & UI:** React 19 · Next.js (App Router, Turbopack) · TypeScript · JavaScript (ES6+) · Tailwind CSS · HTML5/CSS3 · Zustand · Recharts
-- **Cloud, Datos & Integración:** Google Cloud Firestore · Firebase Auth · Arquitectura de Microfrontends · Single Sign-On (SSO con tokens cifrados) · APIs REST · ExcelJS
-- **DevOps & Flujo de Trabajo:** Git · GitHub Actions (CI/CD) · Kanban · ERP / SAP · Excel Avanzado
+- **Cloud, Datos & Integración:** Firebase (Cloud Firestore, Auth, Hosting) · Google Cloud · Arquitectura de Microfrontends · Single Sign-On (SSO con tokens cifrados) · APIs REST · ExcelJS
+- **IA, DevOps & Flujo de Trabajo:** Google Antigravity IDE (desarrollo asistido por agentes de IA) · Git · GitHub · GitHub Actions (CI/CD) · Kanban · ERP / SAP · Excel Avanzado
 
 ---
 
